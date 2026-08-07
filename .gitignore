@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+airflow-venv/
+dbt-venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+
+# dbt
+target/
+logs/
+.dbt/
+
+# Airflow
+airflow.db
+airflow-webserver.pid
+airflow.cfg
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store

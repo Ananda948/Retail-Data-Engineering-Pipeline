@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: retail_bronze
+    catalog: workspace
+    schema: retail_bronze
+
+    tables:
+      - name: categories
+      - name: customers
+      - name: employees
+      - name: order_items
+      - name: orders
+      - name: payments
+      - name: products
+      - name: promotions
+      - name: returns
+      - name: shipments
+      - name: stores
+      - name: suppliers
