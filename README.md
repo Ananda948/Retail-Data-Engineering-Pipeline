@@ -316,7 +316,18 @@ python -m scripts.load.upload_to_minio
 
 ## 4. Load Bronze
 
-Explain.
+The Bronze layer stores raw retail data in Databricks with minimal transformation.
+
+Because this project uses Databricks SQL Warehouse, the raw CSV files are first uploaded to a Unity Catalog Volume and then loaded into Delta tables using the `read_files()` SQL function.
+
+### Upload Raw Files to Databricks Volume
+
+Create a volume under:
+
+```text
+Catalog : workspace
+Schema  : retail_bronze
+Volume  : raw_files
 
 ---
 
